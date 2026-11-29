@@ -1,62 +1,40 @@
 class Solution {
-    static int prec(char c) {
-        switch (c) {
-            case '^': return 3;
-            case '*':
-            case '/': return 2;
-            case '+':
-            case '-': return 1;
+    private static int prec(char ch) {
+        return (ch == '^') ? 3 : (ch == '*' || ch == '/') ? 2 : (ch == '+' || ch == '-') ? 1 : -1;
+    }
+
+    private static String flipReverse(String s) {
+        StringBuilder sb = new StringBuilder(s.length());
+        for (int i = s.length() - 1; i >= 0; i--) {
+            char c = s.charAt(i);
+            sb.append(c == '(' ? ')' : c == ')' ? '(' : c);
         }
-        return -1;
+        return sb.toString();
     }
 
     static String infixToPrefix(String s) {
-        int n = s.length();
+        String rev = flipReverse(s);
+        StringBuilder out = new StringBuilder(s.length());
+        Deque<Character> st = new ArrayDeque<>();
 
-        // Step 1: reverse and swap brackets
-        char[] rev = new char[n];
-        for (int i = 0; i < n; i++) {
-            char ch = s.charAt(n - 1 - i);
-            if (ch == '(') rev[i] = ')';
-            else if (ch == ')') rev[i] = '(';
-            else rev[i] = ch;
-        }
-
-        // Step 2: infix -> postfix (with modified associativity rule)
-        StringBuilder out = new StringBuilder();
-        Deque<Character> stack = new ArrayDeque<>();
-
-        for (char ch : rev) {
+        for (char ch : rev.toCharArray()) {
             if (Character.isLetterOrDigit(ch)) {
                 out.append(ch);
             } else if (ch == '(') {
-                stack.push(ch);
+                st.push(ch);
             } else if (ch == ')') {
-                while (!stack.isEmpty() && stack.peek() != '(') {
-                    out.append(stack.pop());
-                }
-                stack.pop(); // remove '('
+                while (!st.isEmpty() && st.peek() != '(') out.append(st.pop());
+                if (!st.isEmpty()) st.pop();
             } else {
-                if (ch == '^') {
-                    while (!stack.isEmpty() && stack.peek() != '('
-                            && prec(stack.peek()) >= prec(ch)) {
-                        out.append(stack.pop());
-                    }
-                } else {
-                    while (!stack.isEmpty() && stack.peek() != '('
-                            && prec(stack.peek()) > prec(ch)) {
-                        out.append(stack.pop());
-                    }
+                while (!st.isEmpty() && st.peek() != '(' &&
+                      (prec(st.peek()) > prec(ch) || (prec(st.peek()) == prec(ch) && ch == '^'))) {
+                    out.append(st.pop());
                 }
-                stack.push(ch);
+                st.push(ch);
             }
         }
 
-        while (!stack.isEmpty()) {
-            out.append(stack.pop());
-        }
-
-        // Step 3: reverse postfix to get prefix
+        while (!st.isEmpty()) out.append(st.pop());
         return out.reverse().toString();
     }
 }
