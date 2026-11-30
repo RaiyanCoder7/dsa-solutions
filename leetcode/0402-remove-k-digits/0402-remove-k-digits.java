@@ -1,35 +1,37 @@
 class Solution {
     public String removeKdigits(String num, int k) {
+        int n = num.length();
+        if (k >= n) {
+            return "0";
+        }
+
         Deque<Character> stack = new ArrayDeque<>();
 
-        for (char ch : num.toCharArray()) {
-            // Remove larger preceding digits while k > 0
-            while (!stack.isEmpty() && k > 0 && stack.peek() > ch) {
+        for (int i = 0; i < n; i++) {
+            char ch = num.charAt(i);
+            while (k > 0 && !stack.isEmpty() && stack.peek() > ch) {
                 stack.pop();
                 k--;
             }
             stack.push(ch);
         }
 
-        // If k removals remain, pop from the top (largest digits at the end)
         while (k > 0 && !stack.isEmpty()) {
             stack.pop();
             k--;
         }
 
-        // Build string from bottom to top of the stack
         StringBuilder sb = new StringBuilder();
         while (!stack.isEmpty()) {
             sb.append(stack.removeLast());
         }
 
-        // Strip leading zeros
         int idx = 0;
         while (idx < sb.length() && sb.charAt(idx) == '0') {
             idx++;
         }
 
-        String result = sb.substring(idx);
-        return result.isEmpty() ? "0" : result;
+        String ans = sb.substring(idx);
+        return ans.isEmpty() ? "0" : ans;
     }
 }
