@@ -1,24 +1,19 @@
 class Solution {
     int[] countGreater(int arr[], int indices[]) {
         int n = arr.length;
-        int queries = indices.length;
-        int[] ans = new int[queries];
-
-        for (int q = 0; q < queries; q++) {
-            int idx = indices[q];
+        int q = indices.length;
+        int[] ans = new int[q];
+        for(int i = 0; i < q; i++) {
+            int idx = indices[i];
             int target = arr[idx];
             int count = 0;
-
-            // Scan strictly to the right of idx
-            for (int j = idx + 1; j < n; j++) {
-                if (arr[j] > target) {
+            for(int j = idx + 1; j < n; j++) {
+                if(arr[j] > target) {
                     count++;
                 }
             }
-
-            ans[q] = count;
+            ans[i] = count;
         }
-
         return ans;
     }
 }
