@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0316-remove-duplicate-letters) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
 | [0937-online-stock-span](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0937-online-stock-span) |
 ## Data Stream
@@ -444,5 +446,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
