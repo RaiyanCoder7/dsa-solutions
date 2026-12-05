@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0169-majority-element) |
 | [0189-rotate-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
+| [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0283-move-zeroes) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 | [0948-sort-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0948-sort-an-array) |
 ## Merge Sort
 |  |
@@ -449,11 +451,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1802-number-of-students-unable-to-eat-lunch) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
