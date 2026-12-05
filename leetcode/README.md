@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1605-minimum-number-of-days-to-make-m-bouquets) |
 | [1646-kth-missing-positive-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1646-kth-missing-positive-number) |
 | [1677-matrix-diagonal-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1677-matrix-diagonal-sum) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1802-number-of-students-unable-to-eat-lunch) |
 | [2000-minimum-speed-to-arrive-on-time](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2000-minimum-speed-to-arrive-on-time) |
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2047-find-a-peak-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2047-find-a-peak-element-ii) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0735-asteroid-collision) |
 | [0898-transpose-matrix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0898-transpose-matrix) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1802-number-of-students-unable-to-eat-lunch) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1128-remove-all-adjacent-duplicates-in-string) |
 | [1371-minimum-remove-to-make-valid-parentheses](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1371-minimum-remove-to-make-valid-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1802-number-of-students-unable-to-eat-lunch) |
 | [2227-sum-of-subarray-ranges](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2227-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
@@ -448,4 +451,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1802-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
