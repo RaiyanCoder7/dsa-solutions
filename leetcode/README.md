@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
@@ -480,4 +481,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 | [1286-constrained-subsequence-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1286-constrained-subsequence-sum) |
 | [1549-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1549-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
