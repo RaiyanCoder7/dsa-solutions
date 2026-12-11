@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0162-find-peak-element) |
+| [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0367-valid-perfect-square) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [3453-generate-binary-strings-without-adjacent-zeros](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/3453-generate-binary-strings-without-adjacent-zeros) |
 ## Heap (Priority Queue)
@@ -495,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 ## Depth-First Search
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 ## Breadth-First Search
