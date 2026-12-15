@@ -505,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
+| [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -521,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
+| [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 ## Binary Tree
 |  |
 | ------- |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
+| [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 ## Breadth-First Search
 |  |
 | ------- |
