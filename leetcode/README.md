@@ -505,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0437-path-sum-iii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
@@ -523,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0437-path-sum-iii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
@@ -544,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0437-path-sum-iii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
