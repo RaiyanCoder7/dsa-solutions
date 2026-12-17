@@ -15,30 +15,25 @@
  */
 class Solution {
     public int pathSum(TreeNode root, int targetSum) {
-        if (root == null) {
+        if(root == null) {
             return 0;
         }
-        Map<Long, Integer> prefixCount = new HashMap<>();
-        prefixCount.put(0L, 1);
-        return dfs(root, 0L, targetSum, prefixCount);
+        Map<Long, Integer> prefixMap = new HashMap<>();
+        prefixMap.put(0L, 1);
+        return countPaths(root, 0L, targetSum, prefixMap);
     }
 
-    private int dfs(TreeNode node, long currSum, long targetSum, Map<Long, Integer> prefixCount) {
-        if (node == null) {
+    private int countPaths(TreeNode node, long runningSum, long targetSum, Map<Long, Integer> prefixMap) {
+        if(node == null) {
             return 0;
         }
-
-        currSum += node.val;
-        int pathsHere = prefixCount.getOrDefault(currSum - targetSum, 0);
-
-        prefixCount.put(currSum, prefixCount.getOrDefault(currSum, 0) + 1);
-
-        pathsHere += dfs(node.left, currSum, targetSum, prefixCount);
-        pathsHere += dfs(node.right, currSum, targetSum, prefixCount);
-
-        // Backtrack so this node's prefix sum is only visible to its own subtree
-        prefixCount.put(currSum, prefixCount.get(currSum) - 1);
-
-        return pathsHere;
+        runningSum+= node.val;
+        long neededEarlierSum = runningSum - targetSum;
+        int pathsEndingHere = prefixMap.getOrDefault(neededEarlierSum, 0);
+        prefixMap.put(runningSum, prefixMap.getOrDefault(runningSum, 0) + 1);
+        pathsEndingHere+= countPaths(node.left, runningSum, targetSum, prefixMap);
+        pathsEndingHere+= countPaths(node.right, runningSum, targetSum, prefixMap);
+        prefixMap.put(runningSum, prefixMap.get(runningSum) - 1);
+        return pathsEndingHere;
     }
 }
