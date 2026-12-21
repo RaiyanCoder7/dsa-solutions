@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0316-remove-duplicate-letters](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0316-remove-duplicate-letters) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0402-remove-k-digits) |
@@ -465,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0937-online-stock-span](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0937-online-stock-span) |
 ## Data Stream
 |  |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0437-path-sum-iii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0617-merge-two-binary-trees) |
@@ -541,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0437-path-sum-iii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0617-merge-two-binary-trees) |
@@ -569,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0437-path-sum-iii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0617-merge-two-binary-trees) |
@@ -587,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0617-merge-two-binary-trees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
