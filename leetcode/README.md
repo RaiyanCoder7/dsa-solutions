@@ -526,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0617-merge-two-binary-trees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
+| [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
@@ -580,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0617-merge-two-binary-trees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
+| [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
@@ -615,4 +617,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
+| [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
