@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0943-sum-of-subarray-minimums](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0943-sum-of-subarray-minimums) |
 | [0948-sort-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0948-sort-an-array) |
 | [0974-reorder-data-in-log-files](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0974-reorder-data-in-log-files) |
+| [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1056-capacity-to-ship-packages-within-d-days) |
 | [1286-constrained-subsequence-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1286-constrained-subsequence-sum) |
 | [1408-find-the-smallest-divisor-given-a-threshold](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1408-find-the-smallest-divisor-given-a-threshold) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0937-online-stock-span](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0937-online-stock-span) |
 | [0943-sum-of-subarray-minimums](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0943-sum-of-subarray-minimums) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0957-minimum-add-to-make-parentheses-valid) |
+| [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1078-remove-outermost-parentheses](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1078-remove-outermost-parentheses) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1128-remove-all-adjacent-duplicates-in-string) |
 | [1371-minimum-remove-to-make-valid-parentheses](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1371-minimum-remove-to-make-valid-parentheses) |
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0937-online-stock-span](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0937-online-stock-span) |
 | [0943-sum-of-subarray-minimums](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0943-sum-of-subarray-minimums) |
+| [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [2227-sum-of-subarray-ranges](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2227-sum-of-subarray-ranges) |
 ## Design
 |  |
@@ -538,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
+| [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Depth-First Search
@@ -603,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
+| [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Breadth-First Search
@@ -647,4 +652,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0653-two-sum-iv-input-is-a-bst) |
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
+| [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 <!---LeetCode Topics End-->
