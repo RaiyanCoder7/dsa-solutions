@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0148-sort-list) |
 | [0169-majority-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
@@ -513,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0113-path-sum-ii) |
@@ -577,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0113-path-sum-ii) |
@@ -636,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0098-validate-binary-search-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0450-delete-node-in-a-bst) |
