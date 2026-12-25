@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0324-wiggle-sort-ii) |
 | [0493-reverse-pairs](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0493-reverse-pairs) |
 | [0948-sort-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0948-sort-an-array) |
+| [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 ## Counting
 |  |
 | ------- |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0410-split-array-largest-sum) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0957-minimum-add-to-make-parentheses-valid) |
+| [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 ## Quickselect
 |  |
 | ------- |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
+| [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Depth-First Search
 |  |
@@ -571,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0662-maximum-width-of-binary-tree) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
+| [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Binary Tree
 |  |
@@ -609,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
+| [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Breadth-First Search
 |  |
@@ -653,4 +658,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0783-search-in-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0783-search-in-a-binary-search-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
+| [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
