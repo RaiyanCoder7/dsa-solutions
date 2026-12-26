@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0943-sum-of-subarray-minimums](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0943-sum-of-subarray-minimums) |
 | [1013-fibonacci-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1013-fibonacci-number) |
 | [1286-constrained-subsequence-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1286-constrained-subsequence-sum) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1475-maximum-sum-bst-in-binary-tree) |
 ## Binary Search
 |  |
 | ------- |
@@ -547,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1475-maximum-sum-bst-in-binary-tree) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Depth-First Search
 |  |
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1475-maximum-sum-bst-in-binary-tree) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Binary Tree
 |  |
@@ -617,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1092-maximum-difference-between-node-and-ancestor](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1092-maximum-difference-between-node-and-ancestor) |
 | [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1475-maximum-sum-bst-in-binary-tree) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Breadth-First Search
 |  |
@@ -639,6 +643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0543-diameter-of-binary-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1475-maximum-sum-bst-in-binary-tree) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -663,4 +668,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-insert-into-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0784-insert-into-a-binary-search-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1285-balance-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
+| [1475-maximum-sum-bst-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1475-maximum-sum-bst-in-binary-tree) |
 <!---LeetCode Topics End-->
