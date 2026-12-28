@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0316-remove-duplicate-letters](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0316-remove-duplicate-letters) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
 ## Manacher
 |  |
 | ------- |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
 | [0225-implement-stack-using-queues](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
@@ -571,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0235-lowest-common-ancestor-of-a-binary-search-tree) |
