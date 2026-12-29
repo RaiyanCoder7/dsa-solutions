@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0169-majority-element) |
 | [0189-rotate-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0189-rotate-array) |
+| [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0085-maximal-rectangle) |
+| [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0898-transpose-matrix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0898-transpose-matrix) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1476-count-negative-numbers-in-a-sorted-matrix) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0297-serialize-and-deserialize-binary-tree) |
 | [0316-remove-duplicate-letters](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0316-remove-duplicate-letters) |
@@ -285,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -375,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0113-path-sum-ii) |
+| [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
 | [3453-generate-binary-strings-without-adjacent-zeros](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/3453-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
