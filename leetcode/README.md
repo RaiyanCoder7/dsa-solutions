@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0283-move-zeroes) |
 | [0324-wiggle-sort-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0324-wiggle-sort-ii) |
 | [0410-split-array-largest-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0410-split-array-largest-sum) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0496-next-greater-element-i) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0653-two-sum-iv-input-is-a-bst) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Manacher
 |  |
 | ------- |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [3453-generate-binary-strings-without-adjacent-zeros](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/3453-generate-binary-strings-without-adjacent-zeros) |
 ## Heap (Priority Queue)
 |  |
