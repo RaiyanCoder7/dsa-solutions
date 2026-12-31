@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1646-kth-missing-positive-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1646-kth-missing-positive-number) |
 | [1677-matrix-diagonal-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1677-matrix-diagonal-sum) |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1802-number-of-students-unable-to-eat-lunch) |
+| [1826-maximum-xor-with-an-element-from-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1826-maximum-xor-with-an-element-from-array) |
 | [2000-minimum-speed-to-arrive-on-time](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2000-minimum-speed-to-arrive-on-time) |
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2047-find-a-peak-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2047-find-a-peak-element-ii) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1826-maximum-xor-with-an-element-from-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1826-maximum-xor-with-an-element-from-array) |
 ## Manacher
 |  |
 | ------- |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1826-maximum-xor-with-an-element-from-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1826-maximum-xor-with-an-element-from-array) |
 | [3453-generate-binary-strings-without-adjacent-zeros](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/3453-generate-binary-strings-without-adjacent-zeros) |
 ## Heap (Priority Queue)
 |  |
