@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1056-capacity-to-ship-packages-within-d-days) |
 | [1286-constrained-subsequence-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1286-constrained-subsequence-sum) |
+| [1319-unique-number-of-occurrences](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 | [1408-find-the-smallest-divisor-given-a-threshold](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1408-find-the-smallest-divisor-given-a-threshold) |
 | [1476-count-negative-numbers-in-a-sorted-matrix](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1476-count-negative-numbers-in-a-sorted-matrix) |
 | [1549-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1549-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0653-two-sum-iv-input-is-a-bst) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
+| [1319-unique-number-of-occurrences](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1890-sum-of-beauty-of-all-substrings) |
 ## Divide and Conquer
 |  |
