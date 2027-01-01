@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0169-majority-element) |
 | [0189-rotate-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0212-word-search-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0212-word-search-ii) |
+| [0217-contains-duplicate](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0208-implement-trie-prefix-tree) |
+| [0217-contains-duplicate](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
