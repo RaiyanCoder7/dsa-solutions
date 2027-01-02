@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0283-move-zeroes) |
 | [0324-wiggle-sort-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0324-wiggle-sort-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0410-split-array-largest-sum) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0485-max-consecutive-ones) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0653-two-sum-iv-input-is-a-bst) |
 | [0908-middle-of-the-linked-list](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 | [0941-sort-array-by-parity](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0941-sort-array-by-parity) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0324-wiggle-sort-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0941-sort-array-by-parity](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0941-sort-array-by-parity) |
 | [0948-sort-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0948-sort-an-array) |
 | [0974-reorder-data-in-log-files](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0974-reorder-data-in-log-files) |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0496-next-greater-element-i) |
@@ -228,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0410-split-array-largest-sum) |
