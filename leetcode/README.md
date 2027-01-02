@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-minimum-speed-to-arrive-on-time](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2000-minimum-speed-to-arrive-on-time) |
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2047-find-a-peak-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2047-find-a-peak-element-ii) |
+| [2116-count-number-of-pairs-with-absolute-difference-k](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2116-count-number-of-pairs-with-absolute-difference-k) |
 | [2227-sum-of-subarray-ranges](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2227-sum-of-subarray-ranges) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 | [2737-row-with-maximum-ones](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2737-row-with-maximum-ones) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0893-all-nodes-distance-k-in-binary-tree) |
 | [1319-unique-number-of-occurrences](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1890-sum-of-beauty-of-all-substrings) |
+| [2116-count-number-of-pairs-with-absolute-difference-k](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2116-count-number-of-pairs-with-absolute-difference-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/1890-sum-of-beauty-of-all-substrings) |
+| [2116-count-number-of-pairs-with-absolute-difference-k](https://github.com/RaiyanCoder7/dsa-solutions/tree/master/LeetCode/2116-count-number-of-pairs-with-absolute-difference-k) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
